@@ -1,0 +1,78 @@
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #111827;
+    padding: 25px 20px;
+}
+
+.sidebar h4 {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 5px;
+    margin-top: 8px;
+}
+
+.sidebar a:hover {
+    color: #38bdf8;
+}
+
+/* Main content */
+
+.main-content {
+    padding: 35px;
+}
+
+.main-content h2 {
+    font-weight: bold;
+}
+
+/* Statistics cards */
+
+.stat-card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.stat-card h5 {
+    color: #94a3b8;
+}
+
+.stat-card h2 {
+    color: #38bdf8;
+    margin-top: 15px;
+}
+
+/* Scanner section */
+
+.scanner-card {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.scanner-card input {
+    background-color: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+}
+
+.scanner-card input::placeholder {
+    color: #94a3b8;
+}
