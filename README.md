@@ -30,7 +30,7 @@ Installation and Setup
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/NikhilK26/Network-Port-Scanner.git
 cd Network-Port-Scanner
 
 2. Create a virtual environment
